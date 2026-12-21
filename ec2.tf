@@ -3,6 +3,6 @@ resource "aws_instance" "vm" {
   instance_type = "t3.micro"
   key_pair = "private_key"
   tags = {
-    Name = "server-01"
+    Name = "tf-server"
   }
 }
